@@ -1,0 +1,7 @@
+
+streamlit
+transformers==4.57.1
+torch
+pandas
+safetensors
+huggingface-hub>=0.34.0,<1.0
